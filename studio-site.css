@@ -40,8 +40,8 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px soli
 .hero h1, h2, h3, p { margin: 0; }
 .kicker { display: flex; align-items: center; gap: .55rem; color: #a6dbd2; font: 500 .8rem/1.6 var(--mono); letter-spacing: .055em; text-transform: uppercase; }
 .kicker span { display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: var(--mint); flex: none; }
-.hero h1 { margin-top: 1.2rem; font-size: clamp(3.05rem, 6.6vw, 6rem); font-weight: 800; letter-spacing: -.075em; line-height: .99; }
-.hero h1 em { display: block; color: var(--mint); font-style: normal; }
+.hero h1 { margin-top: 1.2rem; font-size: clamp(2.45rem, 4.25vw, 4.1rem); font-weight: 800; letter-spacing: -.075em; line-height: .99; }
+.hero h1 em { white-space: nowrap; color: var(--mint); font-style: normal; }
 .hero-lead { max-width: 36rem; margin-top: 1.75rem; color: #b9c8da; font-size: clamp(1rem, 1.6vw, 1.2rem); }
 .buttons { display: flex; flex-wrap: wrap; gap: .65rem; margin-top: 1.65rem; }
 .specimen { position: relative; isolation: isolate; border: 1px solid #324861; border-radius: .9rem; background: var(--navy-panel); box-shadow: 0 16px 55px #0004, 15px 15px 0 #12303e; overflow: hidden; }
@@ -89,6 +89,7 @@ h3 { font-size: 1.16rem; line-height: 1.35; letter-spacing: -.025em; }
 .model-files dd { margin: .25rem 0 0; color: var(--muted); }
 .sample-section, .faq-section { background: #edf3f5; color: var(--ink); border-block: 1px solid #dae5eb; }
 .sample-grid, .process-grid, .faq-grid { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1fr); gap: clamp(2rem, 6vw, 6.2rem); align-items: center; }
+.sample-copy .intake-note { font-size: .89rem; }
 .sample-copy .btn.primary { background: var(--teal); color: white; }
 .sample-copy .btn.primary:hover { background: #07575d; }
 .sample-copy .btn.outline { border-color: #9baeb8; color: var(--ink); }

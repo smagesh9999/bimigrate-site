@@ -1,10 +1,10 @@
-# Sample Desktop Pack
+# BI Migrate sample
 
-The website showcases a Studio batch produced from the public `sample_workbook.twb` fixture. The fixture was submitted as `Sales Performance Sample.twb`.
+The [demo workbook](./Sales_Performance_Sample.twbx) packages the public sales workbook fixture with three synthetic CSV tables. No client data is included.
 
-- `BI_Migrate_Studio_Sample.zip` contains the editable Power BI project, executive audit, and batch summary CSV.
-- `BI_Migrate_Studio_Sample_Audit.pdf` is the executive audit included in that ZIP.
-- `studio-audit-preview.png` shows the first page of that audit.
+- [Editable project and audit](./BI_Migrate_Sample.zip)
+- [Executive audit PDF](./BI_Migrate_Sample_Audit.pdf)
+- [Audit preview](./audit-preview.png)
 
 ## Original Desktop Pack
 
